@@ -14,5 +14,4 @@ namespace ScopeB {
 
 int main() {
     ScopeA::print();
-    ScopeB::print();
-} 
+    ScopeB::print();} 
