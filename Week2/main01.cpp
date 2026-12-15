@@ -1,20 +1,18 @@
 #include <iostream>
 
-namespace Classroom {
+namespace ScopeA {
     void print() {
-        std::cout << "Welcome to the Classroom\n";
-        std::cout << "Lesson starts at nine\n";
+        std::cout << "Namespace Scope A\n";
     }
 }
 
-namespace Cafeteria {
+namespace ScopeB {
     void print() {
-        std::cout << "Welcome to the Cafeteria\n";
-        std::cout << "Today's menu is soup\n";
+        std::cout << "Namespace Scope B\n";
     }
 }
 
 int main() {
-    Classroom::print();
-    Cafeteria::print();
-}
+    ScopeA::print();
+    ScopeB::print();
+} 
